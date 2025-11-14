@@ -1,0 +1,13 @@
+question,optionA,optionB,optionC,optionD,correctAnswer
+"p5.js 是基於哪種程式語言？","Python","Java","C++","JavaScript","JavaScript"
+"在 p5.js 中，用於設定畫布大小的函式是？","size()","canvas()","createCanvas()","setup()","createCanvas()"
+"p5.js 程式碼中，哪一個函式負責繪製連續的動畫或畫面？","setup()","draw()","preload()","main()","draw()"
+"在 p5.js 中，控制筆刷顏色的函式是？","color()","fill()","stroke()","paint()","fill()"
+"要讓圖形有邊框，應該使用哪個函式？","noFill()","rectMode()","stroke()","border()","stroke()"
+"地球繞著什麼轉？","月球","太陽","火星","金星","太陽"
+"水的化學式是什麼？","O2","CO2","H2O","N2","H2O"
+"哪種動物是哺乳類？","麻雀","鯨魚","鱷魚","烏龜","鯨魚"
+"10乘以5是多少？","10","50","500","15","50"
+"臺灣的首都是哪裡？","臺中","臺南","高雄","臺北","臺北"
+"最高的山峰是哪座？","富士山","玉山","聖母峰","喜馬拉雅山","聖母峰"
+"光速大約是多少？","300 m/s","300 km/s","300000 km/s","300000 m/s","300000 km/s"
